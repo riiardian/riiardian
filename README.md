@@ -1,115 +1,45 @@
-<div align="center">
-  <h1 align="center">Rio Ardian Pratama</h1>
-  <p align="center">
-    <strong>Systems Architect &amp; Backend Engineer</strong><br/>
-    High-Concurrency Infrastructure &amp; Transactional Systems
-  </p>
+# Rio Ardian Pratama
 
-  <a href="https://github.com/riiardian">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2200&pause=600&color=38BDF8&background=0D1117&center=true&vCenter=true&width=440&lines=Backend+Engineer+%7C+Go+%2F+Rust;Founder+of+AeroFlazz+%26+PaySaku;High-Throughput+APIs+%26+Microservices;Linux+Systems+%26+Cloud+Infrastructure" alt="Terminal Typing" />
-  </a>
+Backend developer and Informatics student at Telkom University, based in Tangerang, Indonesia. I build web backends, payment and provider integrations, and Linux deployments, alongside participating in authorized Vulnerability Disclosure Programs (VDP).
 
-  <br/><br/>
-
-  <p align="center">
-    <a href="https://github.com/riiardian">
-      <img src="https://img.shields.io/badge/GitHub-riiardian-181717?style=flat-square&logo=github" alt="GitHub" />
-    </a>
-    <a href="mailto:ardianrio990@gmail.com">
-      <img src="https://img.shields.io/badge/Email-ardianrio990%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://linkedin.com/in/riiardian">
-      <img src="https://img.shields.io/badge/LinkedIn-Rio%20Ardian-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
-    </a>
-    <img src="https://img.shields.io/badge/Location-Tangerang%2C%20Indonesia-0052CC?style=flat-square" alt="Location" />
-  </p>
-</div>
+GitHub: [github.com/riiardian](https://github.com/riiardian) | Email: [ardianrio990@gmail.com](mailto:ardianrio990@gmail.com)
 
 ---
 
-### About Me
+## Selected Projects
 
-Software engineer berbasis di Tangerang yang berfokus pada arsitektur sistem backend, pemrosesan transaksi finansial, dan kehandalan infrastruktur Linux. Menempuh studi Teknik Informatika di Telkom University sembari aktif membangun serta mengoperasikan platform digital mandiri berskala produksi.
+### AeroFlazz
+Digital product and PPOB transaction platform. I built the Go REST API, integrated provider APIs, modeled PostgreSQL data with Redis caching, developed the Next.js frontend, and manage the Linux and Nginx deployment.
 
-Bekerja utamanya dengan **Go (Golang)**, **Rust**, dan **Next.js**, dengan perhatian khusus pada integritas data, efisiensi resource server, dan stabilitas layanan saat menangani lonjakan transaksi nyata.
+Stack: Go (Fiber v2) / PostgreSQL / Redis / Next.js / TypeScript / Nginx
 
----
+Links: [aeroflazz.com](https://aeroflazz.com) | [About](https://aeroflazz.com/tentang-kami)
 
-### Featured Projects
+### PaySaku
+QRIS payment gateway and merchant mutation reconciliation service. I built the Rust backend API, implemented encrypted token storage (AES-256-GCM) and HMAC-SHA256 webhook signing, and developed the React frontend.
 
-#### AeroFlazz — Platform Distribusi Digital &amp; PPOB Otomatis
-Platform agregator produk digital dan layanan PPOB yang melayani transaksi pulsa, paket data, token listrik, voucher game, hingga nomor virtual OTP secara otomatis selama 24 jam.
+Stack: Rust (Axum / Tokio / SQLx) / PostgreSQL / React / TypeScript / Tailwind CSS
 
-Teknologi: `Go (Fiber v2)` / `PostgreSQL` / `Redis` / `Next.js 16` / `TypeScript` / `Nginx`
-
-Tautan: [Website Resmi (aeroflazz.com)](https://aeroflazz.com) | [Tentang Pengembang](https://aeroflazz.com/tentang-kami)
-
----
-
-#### PaySaku — Payment Gateway QRIS &amp; Otomasi Mutasi Merchant
-Gerbang pembayaran digital real-time berbasis Rust untuk rekonsiliasi mutasi otomatis multi-channel (GoBiz dan ShopeePay Merchant) guna mendukung settlement transaksi instan.
-
-Teknologi: `Rust (Tokio / Axum)` / `React 19` / `TypeScript` / `PostgreSQL` / `Tailwind CSS`
-
-Tautan: [Website Resmi (paysaku.site)](https://paysaku.site) | [Dokumentasi API](https://paysaku.site/docs)
+Links: [paysaku.site](https://paysaku.site) | [API Docs](https://paysaku.site/docs)
 
 ---
 
-#### Kertanusa — Platform Telemetri &amp; AI Presisi Pertanian
-Sistem pendukung keputusan pertanian presisi yang memadukan integrasi data satelit cuaca global (ECMWF, NOAA, BMKG) dan visi komputer untuk diagnosis kondisi tanaman.
+## Security Disclosures & Recognition
 
-Teknologi: `Next.js` / `TypeScript` / `Tailwind CSS` / `Vision AI` / `Leaflet GIS`
+I report web application security issues through authorized Vulnerability Disclosure Programs (VDP). Technical details, affected endpoints, and vulnerability classes are not publicly disclosed.
 
-Tautan: [Repositori GitHub (riiardian/kertanusa)](https://github.com/riiardian/kertanusa)
+BMKG-CSIRT (Badan Meteorologi, Klimatologi, dan Geofisika) | Certificate of Appreciation for vulnerability reporting through the official BMKG-CSIRT VDP channel.
 
-<div align="center" style="margin-top: 15px;">
-  <a href="https://github.com/riiardian/kertanusa">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=riiardian&repo=kertanusa&theme=github_dark&hide_border=false" alt="Kertanusa Repo Card" />
-  </a>
-</div>
+Pemerintah Kota Banda Aceh | Certificate of Appreciation for vulnerability reporting on government digital services through the official VDP channel.
 
 ---
 
-### Cyber Threat &amp; Defensive Operations
+## Technical Stack
 
-<div align="center">
-  <img src="assets/cyber-telemetry-hud.gif" width="100%" alt="Cyber Security Telemetry HUD" />
-</div>
-
----
-
-### Tech Stack &amp; Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,ts,js,nextjs,react,tailwind,postgres,mysql,redis,docker,linux,nginx,git,github,postman&theme=dark&perline=8" alt="Tech Stack" />
-</div>
-
-<br/>
-
-| Bidang | Teknologi |
+| Area | Technologies |
 | :--- | :--- |
-| **Bahasa Pemrograman** | Go (Golang), Rust, TypeScript, JavaScript, SQL, Python |
-| **Backend &amp; Arsitektur** | Fiber, Axum, Tokio Async, RESTful API, Microservices, Worker Queues |
-| **Frontend &amp; UI** | Next.js (App Router), React, Tailwind CSS |
-| **Basis Data &amp; Caching** | PostgreSQL, MySQL, Redis, SQLite |
-| **DevOps &amp; Server** | Linux (Debian/Ubuntu), Nginx Reverse Proxy, PM2, Supervisor, Cloudflare Edge |
-
----
-
-### Activity &amp; Commit Telemetry
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/riiardian/riiardian/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=riiardian&theme=github-dark-blue&hide_border=true" width="95%" alt="GitHub Streak & Contributions" />
-</div>
-
----
-
-<div align="center">
-  <sub>© 2026 Rio Ardian Pratama</sub>
-</div>
+| Languages | Go / Rust / TypeScript / SQL / Python |
+| Backend & APIs | Fiber / Axum / Tokio / SQLx / GORM / REST API |
+| Frontend | Next.js / React / Tailwind CSS |
+| Data & Caching | PostgreSQL / MySQL / Redis / SQLite |
+| Infrastructure | Linux / Nginx / Cloudflare / PM2 / Supervisor / Git |
