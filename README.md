@@ -1,22 +1,31 @@
 # Rio Ardian Pratama
 
-Backend developer and Informatics student at Telkom University, based in Tangerang, Indonesia. I build web backends, payment and provider integrations, and Linux deployments, alongside participating in authorized Vulnerability Disclosure Programs (VDP).
+Independent cybersecurity researcher and Informatics student at Telkom University with a foundation in back-end web development. Understanding how server-side systems are built guides how I break them.
 
 GitHub: [github.com/riiardian](https://github.com/riiardian) | Email: [ardianrio990@gmail.com](mailto:ardianrio990@gmail.com)
+
+---
+
+## Security Research & Disclosures
+
+In web application security and VAPT, I focus on manual testing of authentication flows, access control boundaries, and API business logic through authorized Vulnerability Disclosure Programs (VDP). Technical details, affected endpoints, and vulnerability classes are kept confidential under disclosure policy.
+
+- **BMKG-CSIRT** (Badan Meteorologi, Klimatologi, dan Geofisika) — Certificate of Appreciation (Nov 2026) for reporting and coordinating vulnerability findings through the official BMKG-CSIRT VDP.
+- **Pemerintah Kota Banda Aceh** (Diskominfotik) — Certificate of Appreciation (Oct 2026) for analyzing and reporting vulnerabilities in municipal digital information systems.
 
 ---
 
 ## Selected Projects
 
 ### AeroFlazz
-Digital product and PPOB transaction platform. I built the Go REST API, integrated provider APIs, modeled PostgreSQL data with Redis caching, developed the Next.js frontend, and manage the Linux and Nginx deployment.
+An automated web platform for digital product purchases and utility bill payments. I designed and built the back-end API, database architecture, and web dashboard, and manage the production deployment.
 
-Stack: Go (Fiber v2) / PostgreSQL / Redis / Next.js / TypeScript / Nginx
+Stack: Go (Fiber) / PostgreSQL / Redis / Next.js / TypeScript / Nginx
 
 Links: [aeroflazz.com](https://aeroflazz.com) | [About](https://aeroflazz.com/tentang-kami)
 
 ### PaySaku
-QRIS payment gateway and merchant mutation reconciliation service. I built the Rust backend API, implemented encrypted token storage (AES-256-GCM) and HMAC-SHA256 webhook signing, and developed the React frontend.
+A QRIS payment gateway and automated payment verification service for online merchants. I built the back-end API, merchant dashboard, and payment reconciliation system.
 
 Stack: Rust (Axum / Tokio / SQLx) / PostgreSQL / React / TypeScript / Tailwind CSS
 
@@ -24,22 +33,12 @@ Links: [paysaku.site](https://paysaku.site) | [API Docs](https://paysaku.site/do
 
 ---
 
-## Security Disclosures & Recognition
+## Technical Focus
 
-I report web application security issues through authorized Vulnerability Disclosure Programs (VDP). Technical details, affected endpoints, and vulnerability classes are not publicly disclosed.
-
-BMKG-CSIRT (Badan Meteorologi, Klimatologi, dan Geofisika) | Certificate of Appreciation for vulnerability reporting through the official BMKG-CSIRT VDP channel.
-
-Pemerintah Kota Banda Aceh | Certificate of Appreciation for vulnerability reporting on government digital services through the official VDP channel.
-
----
-
-## Technical Stack
-
-| Area | Technologies |
+| Area | Focus & Technologies |
 | :--- | :--- |
+| Security | Web & API VAPT / Authentication & Access Control / Business Logic / Responsible Disclosure |
 | Languages | Go / Rust / TypeScript / SQL / Python |
-| Backend & APIs | Fiber / Axum / Tokio / SQLx / GORM / REST API |
-| Frontend | Next.js / React / Tailwind CSS |
-| Data & Caching | PostgreSQL / MySQL / Redis / SQLite |
+| Back-End & Data | Fiber / Axum / Tokio / SQLx / GORM / PostgreSQL / Redis |
+| Front-End | Next.js / React / Tailwind CSS |
 | Infrastructure | Linux / Nginx / Cloudflare / PM2 / Supervisor / Git |
