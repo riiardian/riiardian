@@ -22,7 +22,7 @@ An automated web platform for digital product purchases and utility bill payment
 
 Stack: Go (Fiber) / PostgreSQL / Redis / Next.js / TypeScript / Nginx
 
-Links: [aeroflazz.com](https://aeroflazz.com) | [About](https://aeroflazz.com/tentang-kami)
+Links: [aeroflazz.com](https://aeroflazz.com) | [API Docs](https://aeroflazz.com/api-docs)
 
 ### PaySaku
 A QRIS payment gateway and automated payment verification service for online merchants. I built the back-end API, merchant dashboard, and payment reconciliation system.
